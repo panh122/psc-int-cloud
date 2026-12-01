@@ -73,7 +73,7 @@ HTML_TEMPLATE = """
     <div class="card">
         <div class="badge">● LIVE ON CLOUD</div>
         <h1>Xin chào, {{ student_name }}!</h1>
-        <p class="subtitle">Ha ha ha - Ứng dụng đầu tiên của tôi đã thoát khỏi localhost và đang chạy trên hạ tầng đám mây.</p>
+        <p class="subtitle">Ha ha ha - Ứng dụng đầu tiên của tôi .</p>
         
         <div class="metrics">
             <div class="metric-row">
